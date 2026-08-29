@@ -136,7 +136,7 @@ Plant-disease-Detection/
 
 ### 1. Clone or Open the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/Plant-disease-Detection.git
+git clone https://github.com/tribhu05/Plant-disease-Detection.git
 cd Plant-disease-Detection
 ```
 
