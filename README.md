@@ -212,14 +212,3 @@ The composite disease severity index is formulated as:
 $$\text{Severity Index} = 0.6 \times \left(\frac{\sum [L > 0.40]}{N}\right) + 0.4 \times \text{Mean}(L_{[L > 0.40]})$$
 
 ---
-
-## 👥 Authors & Acknowledgments
-
-- **Priyanka Singh** (24BAI10316)
-- **Vipul Kumar Verma** (24BAI10619)
-- **Divyanshi Shrivastava** (24BAI10822)
-- **Manish Ranjan Rout** (24BAI10633)
-- **Thribhuwan Singh** (24BAI10358)
-- **P Roshan** (24BAI10682)
-
-**Supervised by:** Dr. Vinesh Kumar (School of Computing Science and Engineering, VIT Bhopal University)
