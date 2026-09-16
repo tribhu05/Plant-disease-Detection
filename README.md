@@ -1,4 +1,4 @@
-# 🌿 CropGuard: Multi-Crop Disease Detection & Explainable AI (XAI)
+#CropGuard: Multi-Crop Disease Detection & Explainable AI (XAI)
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 - [Executive Overview](#-executive-overview)
 - [System Architecture](#-system-architecture)
 - [Supported Crops & Classes (22 Categories)](#-supported-crops--classes-22-categories)
@@ -26,7 +26,7 @@
 
 ---
 
-## 📖 Executive Overview
+## Executive Overview
 
 CropGuard is an end-to-end agricultural deep learning system engineered to address the critical **"Expert Gap"** in crop pathology diagnosis. Traditional visual inspection of foliar pathogens is subjective, labor-intensive, and prone to misdiagnosis between visually resembling bacterial, fungal, and viral infections. 
 
@@ -36,7 +36,7 @@ To eliminate the traditional "black-box" barrier of AI in agriculture, CropGuard
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 graph LR
@@ -54,7 +54,7 @@ graph LR
 
 ---
 
-## 🎯 Supported Crops & Classes (22 Categories)
+## Supported Crops & Classes (22 Categories)
 
 | Crop | Supported Pathology Conditions |
 | :--- | :--- |
@@ -65,7 +65,7 @@ graph LR
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 1. **High-Precision ConvNeXt Backbone**:
    - Modern pure-convolutional network with Vision Transformer (ViT) design principles.
@@ -88,7 +88,7 @@ graph LR
 
 ---
 
-## 📊 Performance Benchmarks
+## Performance Benchmarks
 
 | Evaluation Metric | ConvNeXt-Tiny Result |
 | :--- | :---: |
@@ -98,7 +98,7 @@ graph LR
 | **Weighted Average F1-Score** | **`0.9319`** |
 | **Inference Latency** | **`< 1.0 second`** per image (CPU) |
 
-### 📈 Convergence & Evaluation Plots
+### Convergence & Evaluation Plots
 
 - **Training & Validation Curves**: [`accuracy_loss_curve.png`](accuracy_loss_curve.png)
 - **22-Class Confusion Matrix**: [`confusion_matrix.png`](confusion_matrix.png)
@@ -106,7 +106,7 @@ graph LR
 
 ---
 
-## 📁 Project Directory Structure
+## Project Directory Structure
 
 ```text
 Plant-disease-Detection/
@@ -132,7 +132,7 @@ Plant-disease-Detection/
 
 ---
 
-## 🚀 Installation & Quickstart
+## Installation & Quickstart
 
 ### 1. Clone or Open the Repository
 ```bash
@@ -156,7 +156,7 @@ pip install torch torchvision streamlit numpy pandas matplotlib pillow scikit-le
 
 ---
 
-## ⚡ Running the Interactive Web Application
+## Running the Interactive Web Application
 
 To launch the CropGuard diagnostic dashboard:
 
@@ -176,7 +176,7 @@ Then open your browser to **`http://localhost:8501`**.
 
 ---
 
-## 🧪 Training the Model
+## Training the Model
 
 To train or fine-tune the model on the dataset:
 
@@ -197,7 +197,7 @@ train_model(
 
 ---
 
-## 🔬 Explainable AI (Grad-CAM) & Severity Index
+## Explainable AI (Grad-CAM) & Severity Index
 
 ### 1. Grad-CAM Activation Computation
 Grad-CAM computes the gradient of class score $y^c$ with respect to feature activation maps $A^k$ in the final convolutional stage of ConvNeXt (`model.features[-1][-1]`):
